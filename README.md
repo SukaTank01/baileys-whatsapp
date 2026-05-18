@@ -436,7 +436,7 @@ Thanks to the following awesome contributors who help improve this project 💖
       <a href="https://github.com/SukaTank01">
         <img src="https://github.com/SukaTank01.png" width="80px;" style="border-radius:50%;" alt="Developer"/>
         <br />
-        <sub><b>z4phdev</b></sub>
+        <sub><b>SukaTank01</b></sub>
       </a>
     </td>
   </tr>
